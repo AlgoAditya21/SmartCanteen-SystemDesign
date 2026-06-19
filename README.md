@@ -257,7 +257,7 @@ Ensures a single shared instance for stateful components.
 - **O** - Open/Closed: Add new payment methods without modifying existing code
 - **L** - Liskov Substitution: Student/Admin interchangeable as User
 - **I** - Interface Segregation: Separate interfaces for API contracts, repositories, queue observers, and payment strategies
-- **D** - Dependency Inversion: Services are constructed with repository dependencies and can be injected/swapped for testing
+- **D** - Dependency Inversion: Services are constructed with repository dependencies and can be injected/swapped for testing.  
 
 ## Building for Production
 
